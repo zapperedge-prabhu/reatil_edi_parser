@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "retail-edi-parsers"
+version = "1.0.0"
+description = "Zero-dependency Python library for parsing X12 EDI retail transactions (810, 820, 830, 832, 840, 843, 846, 850, 855, 856, 860, 861, 867, 869, 870, 812, 997, 999)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = ["EDI", "X12", "retail", "supply chain", "850", "856", "810", "ASN"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Office/Business",
+]
+
+[project.urls]
+Homepage = "https://github.com/your-username/retail-edi-parsers"
+Repository = "https://github.com/your-username/retail-edi-parsers"
+Issues = "https://github.com/your-username/retail-edi-parsers/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["retail_edi_parsers*"]
